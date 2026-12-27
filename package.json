@@ -1,0 +1,14 @@
+{
+  "name": "investec-web3-card",
+  "version": "1.0.0",
+  "description": "Fiat-to-On-Chain bridges using Investec Programmable Cards",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "collateral": "node src/index.js collateral",
+    "dca": "node src/index.js dca",
+    "restricted": "node src/index.js restricted"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
